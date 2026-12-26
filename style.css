@@ -1,0 +1,149 @@
+:root {
+  --bg: #dfe4e3;
+  --card: #fbfcfc;
+  --ink: #17302b;
+  --line: #b7c1bf;
+  --green: #176b50;
+  --haldi: #f2b21b;
+  --red: #b8392b;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: "Baloo 2", system-ui;
+  line-height: 1.2;
+  margin: 0.6em 0 0.4em;
+}
+header {
+  background: #17302b;
+  color: #fff;
+  padding: 8px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+header b {
+  font:
+    800 1.5rem "Baloo 2",
+    system-ui;
+  margin-right: auto;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 20px;
+}
+nav a.on {
+  background: var(--haldi);
+  color: #17302b;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 16px;
+}
+.grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+.tray {
+  background: var(--line);
+  padding: 10px;
+  border-radius: 28px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.box {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 14px;
+  min-width: 0;
+}
+.pic {
+  font-size: 2.6rem;
+}
+.pic img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.tag {
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1px 8px;
+  margin-right: 4px;
+  display: inline-block;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  max-width: 100%;
+}
+button {
+  cursor: pointer;
+}
+.go {
+  background: var(--green);
+  color: var(--card);
+  border: 0;
+}
+.star {
+  border: 0;
+  padding: 0 2px;
+  font-size: 1.4rem;
+  color: var(--haldi);
+  background: none;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+}
+.bar {
+  height: 10px;
+  background: var(--bg);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--green);
+}
+.special {
+  outline: 3px solid var(--haldi);
+}
+.low {
+  color: var(--red);
+}
